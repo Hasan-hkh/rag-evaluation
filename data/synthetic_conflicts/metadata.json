@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "synthetic_conflict_chunking_a",
+    "file_name": "conflict_chunking_a.txt",
+    "title": "[SYNTHETIC] Internal RAG Engineering Note A: Chunking Guidelines",
+    "source_url": "synthetic://conflict-fixture/chunking-a",
+    "author_or_org": "Synthetic Test Fixture A",
+    "topic": "Synthetic Conflict - RAG Chunking",
+    "is_synthetic": true
+  },
+  {
+    "doc_id": "synthetic_conflict_chunking_b",
+    "file_name": "conflict_chunking_b.txt",
+    "title": "[SYNTHETIC] Internal RAG Engineering Note B: Chunking Guidelines",
+    "source_url": "synthetic://conflict-fixture/chunking-b",
+    "author_or_org": "Synthetic Test Fixture B",
+    "topic": "Synthetic Conflict - RAG Chunking",
+    "is_synthetic": true
+  },
+  {
+    "doc_id": "synthetic_conflict_evaluation_a",
+    "file_name": "conflict_evaluation_a.txt",
+    "title": "[SYNTHETIC] Internal Benchmark Policy A: Top-K & Thresholds",
+    "source_url": "synthetic://conflict-fixture/evaluation-a",
+    "author_or_org": "Synthetic Test Fixture A",
+    "topic": "Synthetic Conflict - RAG Evaluation Policy",
+    "is_synthetic": true
+  },
+  {
+    "doc_id": "synthetic_conflict_evaluation_b",
+    "file_name": "conflict_evaluation_b.txt",
+    "title": "[SYNTHETIC] Internal Benchmark Policy B: Top-K & Thresholds",
+    "source_url": "synthetic://conflict-fixture/evaluation-b",
+    "author_or_org": "Synthetic Test Fixture B",
+    "topic": "Synthetic Conflict - RAG Evaluation Policy",
+    "is_synthetic": true
+  }
+]

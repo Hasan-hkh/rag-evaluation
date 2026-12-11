@@ -1,0 +1,4 @@
+[SYNTHETIC TEST FIXTURE - SOURCE B]
+Project Standard: RAG Chunking Guidelines (Version B)
+
+For all enterprise technical documentation pipelines in Project Atlas, the mandatory chunk size is 1024 tokens with a chunk overlap of 200 tokens. Smaller chunks below 500 tokens are prohibited because they break multi-sentence reasoning context.

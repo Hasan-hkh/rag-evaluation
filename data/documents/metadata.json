@@ -1,0 +1,72 @@
+[
+  {
+    "doc_id": "pep8_style_guide",
+    "file_name": "pep8_style_guide.txt",
+    "title": "PEP 8 – Style Guide for Python Code",
+    "source_url": "https://raw.githubusercontent.com/python/peps/main/peps/pep-0008.rst",
+    "canonical_url": "https://peps.python.org/pep-0008/",
+    "author_or_org": "Python Software Foundation (Guido van Rossum, Barry Warsaw, Alyssa Coghlan)",
+    "topic": "Python Coding Style & Conventions",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "pep20_zen_of_python",
+    "file_name": "pep20_zen_of_python.txt",
+    "title": "PEP 20 – The Zen of Python",
+    "source_url": "https://raw.githubusercontent.com/python/peps/main/peps/pep-0020.rst",
+    "canonical_url": "https://peps.python.org/pep-0020/",
+    "author_or_org": "Python Software Foundation (Tim Peters)",
+    "topic": "Python Design Philosophy",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "pep484_type_hints",
+    "file_name": "pep484_type_hints.txt",
+    "title": "PEP 484 – Type Hints",
+    "source_url": "https://raw.githubusercontent.com/python/peps/main/peps/pep-0484.rst",
+    "canonical_url": "https://peps.python.org/pep-0484/",
+    "author_or_org": "Python Software Foundation (Guido van Rossum, Jukka Lehtosalo, Łukasz Langa)",
+    "topic": "Python Static Typing",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "numpy_quickstart",
+    "file_name": "numpy_quickstart.txt",
+    "title": "NumPy Quickstart Tutorial",
+    "source_url": "https://raw.githubusercontent.com/numpy/numpy/main/doc/source/user/quickstart.rst",
+    "canonical_url": "https://numpy.org/doc/stable/user/quickstart.html",
+    "author_or_org": "NumPy Developers",
+    "topic": "Numerical Computing with NumPy",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "pandas_10min",
+    "file_name": "pandas_10min.txt",
+    "title": "10 Minutes to pandas",
+    "source_url": "https://raw.githubusercontent.com/pandas-dev/pandas/main/doc/source/user_guide/10min.rst",
+    "canonical_url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "author_or_org": "pandas Development Team",
+    "topic": "Data Analysis with pandas",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "scikit_learn_paper",
+    "file_name": "scikit_learn_paper.pdf",
+    "title": "Scikit-learn: Machine Learning in Python",
+    "source_url": "https://arxiv.org/pdf/1201.0490",
+    "canonical_url": "https://arxiv.org/abs/1201.0490",
+    "author_or_org": "Pedregosa et al. (JMLR 2011)",
+    "topic": "Machine Learning in Python",
+    "is_synthetic": false
+  },
+  {
+    "doc_id": "rag_lewis_2020",
+    "file_name": "rag_lewis_2020.pdf",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "source_url": "https://arxiv.org/pdf/2005.11401",
+    "canonical_url": "https://arxiv.org/abs/2005.11401",
+    "author_or_org": "Lewis et al. (NeurIPS 2020)",
+    "topic": "Retrieval-Augmented Generation",
+    "is_synthetic": false
+  }
+]

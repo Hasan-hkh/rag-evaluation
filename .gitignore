@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Vector store & processed artifacts (can be rebuilt)
+vector_store/*.index
+vector_store/*.pkl
+vector_store/*.json
+data/processed/*.json
+
+# Outputs & logs
+outputs/evaluation_results/*.json
+outputs/evaluation_results/*.csv
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/

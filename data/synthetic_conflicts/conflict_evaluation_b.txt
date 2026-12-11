@@ -1,0 +1,4 @@
+[SYNTHETIC TEST FIXTURE - SOURCE B]
+Project Atlas Evaluation Policy (Source B)
+
+The default Top-K retrieval parameter for Project Atlas production QA is K=8, and the minimum cosine similarity acceptance threshold is 0.15. Discarding chunks above 0.15 is discouraged as it harms Recall@K.
